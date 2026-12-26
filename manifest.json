@@ -1,0 +1,27 @@
+{
+  "name": "タンジョウビ｜クラスの誕生日",
+  "short_name": "タンジョウビ",
+  "description": "名簿に誕生日を「4/12」「2013-04-12」などの形で入れるだけ。月ごとの一覧（掲示用ポスターを印刷）、今日・今週・来週の誕生日。土日・祝日・長期休み（夏休みなど期間を登録）に当たる子は、前の登校日・あとの登校日・決めた日（例：夏休み",
+  "id": "/tanjoubi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f43f5e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
